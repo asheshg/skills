@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<title>Trail field notebook</title><desc>A salmon field notebook with a teal binding, trail map label, and separately editable gold pencil.</desc>
+<g id="paper"><rect width="480" height="360" fill="#FAF3E2"/></g>
+<g id="shadow"><ellipse cx="242" cy="294" rx="125" ry="13" fill="#E7D9BD"/></g>
+<g id="accents" fill="none" stroke="#D79B32" stroke-width="5" stroke-linecap="round"><path d="M 118 108 L 118 130 M 107 119 L 129 119 M 351 98 L 363 89 M 378 138 L 390 139"/></g>
+<g id="book-pages" stroke="#183B39" stroke-width="5" stroke-linejoin="round"><rect x="153" y="92" width="169" height="195" rx="17" fill="#FAF3E2"/><path d="M 183 275 L 303 275" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g id="book-cover" stroke="#183B39" stroke-width="5"><rect id="cover-panel" x="148" y="81" width="171" height="184" rx="17" fill="#EF927D"/></g>
+<g id="binding" stroke="#183B39" stroke-width="5" stroke-linecap="round"><rect x="148" y="81" width="34" height="184" rx="15" fill="#4B9384"/><path d="M 167 112 L 167 230" fill="none" stroke-width="3"/></g>
+<g id="map-label" stroke="#183B39" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="197" y="116" width="102" height="109" rx="12" fill="#FAF3E2"/><path d="M 210 189 Q 230 164 247 171 T 285 151 M 212 205 Q 243 190 263 197 L 282 186" fill="none" stroke="#4B9384"/><circle cx="284" cy="152" r="5" fill="#EF927D"/><path d="M 213 138 L 213 156 M 204 147 L 222 147" fill="none" stroke="#D79B32" stroke-width="3"/></g>
+<g id="pencil" stroke="#183B39" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path id="pencil-barrel" d="M 332 251 L 365 154 Q 368 145 377 148 Q 387 152 384 161 L 351 257 Z" fill="#D79B32"/><path d="M 332 251 L 336 276 L 351 257 Z" fill="#FAF3E2"/><path d="M 335 268 L 340 270 M 360 166 L 378 172" fill="none"/></g>
+</svg>
