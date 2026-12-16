@@ -4,7 +4,7 @@ An evidence-led Agent Skill for auditing live websites and conditionally benchma
 
 The skill keeps four assessment layers distinct:
 
-- Core UX, including a Nielsen heuristic cross-check
+- Core UX using Nielsen’s public usability heuristics or a supplied framework
 - WCAG 2.2 accessibility
 - Deceptive-pattern recognition
 - Fair Patterns remediation

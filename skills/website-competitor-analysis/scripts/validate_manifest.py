@@ -21,7 +21,7 @@ SCREENSHOT_ROLES = {"target-gap", "competitor-benchmark", "recommendation", "sou
 
 def registry() -> dict[str, set[str]]:
     sources = {
-        "core-ux": ("references/core-ux-framework.md", r"\|\s*([A-Z]{2}\d)\s*\|"),
+        "core-ux": ("references/core-ux-framework.md", r"\|\s*(NH(?:10|[1-9]))\s*\|"),
         "wcag-2.2-aa": ("references/wcag-accessibility-framework.md", r"\b(\d\.\d\.\d{1,2})\b"),
         "deceptive-patterns": ("references/deceptive-pattern-framework.md", r"\|\s*(DP-[A-Z]{3}-\d{2})\s*\|"),
         "fair-patterns": ("references/fair-pattern-remediation-framework.md", r"\|\s*(FP-\d{2})\s*\|"),
@@ -217,7 +217,7 @@ def self_test() -> int:
                 "source": "example.com checkout, desktop, captured YYYY-MM-DD, manual review",
                 "user_harm": "The user may enter a recurring payment unintentionally.",
                 "framework_results": [
-                    {"framework": "core-ux", "code": "IN1", "result": "2"},
+                    {"framework": "core-ux", "code": "NH1", "result": "2"},
                     {
                         "framework": "deceptive-patterns",
                         "code": "DP-SNK-03",
